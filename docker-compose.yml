@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  smtp-webhook:
+    build: .
+    ports:
+      - "${SMTP_PORT:-25}:25"
+    restart: always
+    env_file:
+      - ./.env
