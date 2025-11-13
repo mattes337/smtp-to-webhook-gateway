@@ -76,6 +76,24 @@ To stop the container:
 docker-compose down
 ```
 
+## Testing
+
+A PowerShell script is provided to send a test email to the SMTP gateway.
+
+### Prerequisites
+
+-   PowerShell
+
+### Usage
+
+To send a test email, run the following command in your terminal:
+
+```powershell
+./scripts/send-test-email.ps1 -SmtpServer <your_server_ip> -Port <your_smtp_port>
+```
+
+Replace `<your_server_ip>` with the IP address of the server running the SMTP gateway (e.g., `localhost`) and `<your_smtp_port>` with the port the SMTP server is listening on (default is `25`).
+
 ## Webhook Payload
 
 The webhook will receive a POST request with a JSON payload containing the following fields:
